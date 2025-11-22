@@ -168,7 +168,7 @@ export const PostItem = ({
           {post.type === "sell" ? "Selling" : post.type === "buy" ? "Buying" : "Exchange"}
         </span>
         {post.type === "sell" && post.price && (
-          <span className="ml-2 text-sm font-medium">${post.price}</span>
+          <span className="ml-2 text-sm font-medium">Rs.{post.price}</span>
         )}
         {post.condition && (
           <span className="ml-2 text-xs text-muted-foreground">

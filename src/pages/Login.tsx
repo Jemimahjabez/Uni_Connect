@@ -22,7 +22,7 @@ const Login = () => {
         <div className="p-4 text-center border-b">
           <h1 className="text-3xl font-bold text-uniconnect-primary">UniConnect</h1>
           <p className="text-muted-foreground text-sm">
-            University Marketplace for Students
+            University Marketplace for Presidencians.
           </p>
         </div>
         
